@@ -1,0 +1,235 @@
+
+header{
+    text-align: center;
+    background-color: #2c2c2c;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 900;
+}
+
+h1{
+    letter-spacing: 1px;
+    color: white;
+    font-weight: 200;
+    font-size: 2.0rem;
+    color: whitesmoke;
+}
+
+.menu{
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+    justify-content: center;
+    gap: 30px;
+    
+}
+
+.menu li a{
+    
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    transition: color 0.3;
+    
+}
+
+nav{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+.shippori-mincho-b1-regular {
+  font-family: "Shippori Mincho B1", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li{
+    display: inline;
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.menu li a:hover{
+    color: #a8dadc;
+}
+
+.index section h1{
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-align: center;
+}
+
+h2, h3, p, h4, body{
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+text-align: center;
+margin: 10px;
+}
+
+ h2{
+    margin: 32px 0;
+    padding: 20px;
+    font-size: 30px;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: whitesmoke;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+form{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 0;
+    margin: 10px 0;
+}
+
+.Contacto{
+text-decoration: none;
+padding: 16px 0;
+}
+
+
+.PORTAFOLIO{
+text-decoration: none;
+margin: 32px 0;
+}
+
+.Enviar{
+    background-color: green;
+}
+
+.Borrar{
+    background-color: red;
+}
+ 
+.Enviar, .Borrar{
+    color: whitesmoke;
+}
+
+footer{
+    background-color: #333;
+    color: wheat;
+    padding: 5px 0;
+    width: 100;
+    position: fixed;
+    bottom: 0;
+}
+
+img{
+    width: 16px;
+
+}
+.material-symbols-outlined{
+font-size: 30px;
+margin: 10px;
+}
+
+.home-section {
+  background: linear-gradient(135deg, #f7f3f0 0%, #e6d9d1 100%);
+  padding: 2rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100vh;
+  max-height: 900px;}
+  
+  .grid {
+ display: grid;  
+/* 2 columnas */
+ grid-template-columns: 300px 100px; 
+/* 2 filas */
+ grid-template-rows: 40px 100px; 
+}
+ header{
+ grid-area: header;
+ }
+ footer{
+ grid-area: footer;
+ }
+ section#productos{
+ grid-area: productos;     
+}
+ section#servicios{
+ grid-area: servicios;     
+}
+ nav{
+ grid-area: nav;
+ }
+ aside{
+ grid-area: publicidad;}
+  #grilla {
+ display: grid;
+ grid-template-areas:
+ "nav header header"
+ "nav productos publicidad"
+ "nav servicios publicidad"
+ "nav footer footer";
+ grid-template-rows: 100px 1fr 1fr 75px; 
+grid-template-columns: 20% auto 15%;
+ }
+ .border {
+ border: 1px solid black;}
+
+ .grid {
+ grid-column-gap: 10px;
+ grid-row-gap: 15px;
+ }
+ .border {
+ border: 1px solid black;
+ background-color: yellow;
+ }
+  #grilla {
+ display: grid;
+ grid-template-areas:
+ "nav header header"
+ "nav productos publicidad"
+ "nav servicios publicidad"
+ "nav footer footer";
+ grid-template-rows: 100px1fr 1fr 75px; 
+grid-template-columns: 20% auto 15%;
+ grid-row-gap: 10px;
+ grid-column-gap:10px;
+ height:100vh;
+ margin:0;
+ }
+ #padre {
+ justify-items: center; 
+ align-items:center;  
+ display: grid;
+ width: 95%;
+ grid-template-columns: auto auto;
+ grid-column-gap: 10px;
+ grid-template-rows: 100px 100px;
+ grid-row-gap: 10px;
+ }
+ #padre div {
+ border: solid 1px;
+ font-size: 21px;
+ padding: 5px;
+ background-color: yellow;
+ }
